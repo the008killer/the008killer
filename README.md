@@ -11,7 +11,7 @@
 <br><br>
 
 <!-- MR_ROBOT_QUOTE_START -->
-> *"The network never sleeps because fear is always online."*
+> *"We stare into the code like a preacher into a confession, trying to rewrite the sins of a world that never logged out."*
 >
 > — **Elliot Alderson**
 <!-- MR_ROBOT_QUOTE_END -->
