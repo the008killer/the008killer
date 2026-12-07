@@ -7,7 +7,7 @@
 
 <!-- QUOTE BADGE -->
 <img src="https://img.shields.io/badge/🤖_MR._ROBOT-QUOTE_OF_THE_DAY-00ff41?style=for-the-badge&labelColor=0a0a0a"/>
-<img src="https://komarev.com/ghpvc/?username=the008killer&label=PROFILE_VIEWS&color=000080&style=for-the-badge&labelColor=0a0a0a"/>
+<!-- <img src="https://komarev.com/ghpvc/?username=the008killer&label=PROFILE_VIEWS&color=000080&style=for-the-badge&labelColor=0a0a0a"/> -->
 <br><br>
 
 <!-- MR_ROBOT_QUOTE_START -->
