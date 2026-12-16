@@ -11,7 +11,7 @@
 <br><br>
 
 <!-- MR_ROBOT_QUOTE_START -->
-> *"Power survives by teaching people to measure their own chains."*
+> *"Control is most complete when it feels indistinguishable from destiny."*
 >
 > — **Whiterose**
 <!-- MR_ROBOT_QUOTE_END -->
