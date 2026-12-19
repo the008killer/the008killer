@@ -11,7 +11,7 @@
 <br><br>
 
 <!-- MR_ROBOT_QUOTE_START -->
-> *"Trust is just malware with better branding."*
+> *"Every city has a backdoor; you just have to stop trusting the map."*
 >
 > — **Darlene Alderson**
 <!-- MR_ROBOT_QUOTE_END -->
