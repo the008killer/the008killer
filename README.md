@@ -11,7 +11,7 @@
 <br><br>
 
 <!-- MR_ROBOT_QUOTE_START -->
-> *"Every city has a backdoor; you just have to stop trusting the map."*
+> *"Funny how silence always knows my address before people do."*
 >
 > — **Darlene Alderson**
 <!-- MR_ROBOT_QUOTE_END -->
